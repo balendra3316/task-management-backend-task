@@ -1,3 +1,6 @@
+frontend repo- https://github.com/balendra3316/task-management-frontend
+
+
 # Task Management Backend API
 
 A complete RESTful API built with **Express**, **TypeScript**, **Prisma**, and **PostgreSQL** for task management with JWT authentication.
@@ -586,3 +589,4 @@ npm run dev
 ---
 
 **Built with ❤️ using Node, Express, TypeScript, Prisma, and PostgreSQL**
+
